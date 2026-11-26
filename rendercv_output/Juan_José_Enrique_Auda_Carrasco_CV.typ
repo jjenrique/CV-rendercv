@@ -1,0 +1,253 @@
+// Import the rendercv function and all the refactored components
+#import "@preview/rendercv:0.3.0": *
+
+// Apply the rendercv template with custom configuration
+#show: rendercv.with(
+  name: "Juan José Enrique Auda Carrasco",
+  title: "Juan José Enrique Auda Carrasco - CV",
+  footer: context { [#emph[Juan José Enrique Auda Carrasco -- #str(here().page())\/#str(counter(page).final().first())]] },
+  top-note: [ #emph[Última actualización Ago 2026] ],
+  locale-catalog-language: "es",
+  text-direction: ltr,
+  page-size: "us-letter",
+  page-top-margin: 0.7in,
+  page-bottom-margin: 0.7in,
+  page-left-margin: 0.7in,
+  page-right-margin: 0.7in,
+  page-show-footer: true,
+  page-show-top-note: true,
+  colors-body: rgb(0, 0, 0),
+  colors-name: rgb(0, 79, 144),
+  colors-headline: rgb(0, 79, 144),
+  colors-connections: rgb(0, 79, 144),
+  colors-section-titles: rgb(0, 79, 144),
+  colors-links: rgb(0, 79, 144),
+  colors-footer: rgb(128, 128, 128),
+  colors-top-note: rgb(128, 128, 128),
+  typography-line-spacing: 0.6em,
+  typography-alignment: "justified",
+  typography-date-and-location-column-alignment: right,
+  typography-font-family-body: "Raleway",
+  typography-font-family-name: "Raleway",
+  typography-font-family-headline: "Raleway",
+  typography-font-family-connections: "Raleway",
+  typography-font-family-section-titles: "Raleway",
+  typography-font-size-body: 10pt,
+  typography-font-size-name: 30pt,
+  typography-font-size-headline: 10pt,
+  typography-font-size-connections: 10pt,
+  typography-font-size-section-titles: 1.4em,
+  typography-small-caps-name: false,
+  typography-small-caps-headline: false,
+  typography-small-caps-connections: false,
+  typography-small-caps-section-titles: false,
+  typography-bold-name: false,
+  typography-bold-headline: false,
+  typography-bold-connections: false,
+  typography-bold-section-titles: false,
+  links-underline: false,
+  links-show-external-link-icon: false,
+  header-alignment: left,
+  header-photo-width: 3.5cm,
+  header-space-below-name: 0.7cm,
+  header-space-below-headline: 0.7cm,
+  header-space-below-connections: 0.7cm,
+  header-connections-hyperlink: true,
+  header-connections-show-icons: true,
+  header-connections-display-urls-instead-of-usernames: false,
+  header-connections-separator: "",
+  header-connections-space-between-connections: 0.5cm,
+  section-titles-type: "with_full_line",
+  section-titles-line-thickness: 0.5pt,
+  section-titles-space-above: 0.5cm,
+  section-titles-space-below: 0.3cm,
+  sections-allow-page-break: true,
+  sections-space-between-text-based-entries: 0.3em,
+  sections-space-between-regular-entries: 1.2em,
+  entries-date-and-location-width: 4.15cm,
+  entries-side-space: 0.2cm,
+  entries-space-between-columns: 0.1cm,
+  entries-allow-page-break: false,
+  entries-short-second-row: false,
+  entries-degree-width: 1cm,
+  entries-summary-space-left: 0cm,
+  entries-summary-space-above: 0.12cm,
+  entries-highlights-bullet:  "•" ,
+  entries-highlights-nested-bullet:  "•" ,
+  entries-highlights-space-left: 0cm,
+  entries-highlights-space-above: 0.12cm,
+  entries-highlights-space-between-items: 0.12cm,
+  entries-highlights-space-between-bullet-and-text: 0.5em,
+  date: datetime(
+    year: 2026,
+    month: 8,
+    day: 7,
+  ),
+)
+
+
+= Juan José Enrique Auda Carrasco
+
+  #headline([Ingeniero Civil Electricista | Redes | Automatización])
+
+#connections(
+  [#connection-with-icon("location-dot")[Santiago, Chile]],
+  [#link("mailto:jjauda@uc.cl", icon: false, if-underline: false, if-color: false)[#connection-with-icon("envelope")[jjauda\@uc.cl]]],
+  [#link("tel:+56-9-9696-4945", icon: false, if-underline: false, if-color: false)[#connection-with-icon("phone")[9 9696 4945]]],
+  [#link("https://electricista.umbraldigital.cl/", icon: false, if-underline: false, if-color: false)[#connection-with-icon("link")[electricista.umbraldigital.cl]]],
+  [#link("https://linkedin.com/in/jjauda", icon: false, if-underline: false, if-color: false)[#connection-with-icon("linkedin")[jjauda]]],
+  [#link("https://github.com/jjenrique", icon: false, if-underline: false, if-color: false)[#connection-with-icon("github")[jjenrique]]],
+)
+
+
+== Perfil
+
+Ingeniero Civil Electricista con experiencia en redes y comunicaciones, infraestructura de servidores, sistemas de video, análisis de datos, automatización, inteligencia artificial y desarrollo de software. Apasionado por la tecnología y la innovación, con habilidades en programación y resolución de problemas complejos.
+
+== Experiencia
+
+#regular-entry(
+  [
+    #strong[Ingeniero de Desarrollo e Integración], #link("https://www.srl.cl/empresa/")[SRL] -- Santiago, Chile
+
+  ],
+  [
+    Ago 2024 – Feb 2026
+
+  ],
+  main-column-second-row: [
+    - Implementación de transmisión de cámaras CCTV a internet para más de 20 plantas de revisión técnica DEKRA: desarrollo de servicios locales en servidores para streaming de video, y gestión de dominios públicos, DNS, routing, reglas de firewall y certificados SSL para acceso HTTPS.
+
+    - Desarrollo de app de monitoreo para routers 4G instalados de 626 buses de RED : integración entre APIs de distintos fabricantes y métricas propias en una base de datos SQL, con dashboard web para estado de conexión, tiempo de conexión y usuarios conectados.
+
+    - Desarrollo de red VPN para acceso remoto a servidores y routers 4G de buses RED, con gestión de certificados SSL, servidor DNS local y reglas de firewall.
+
+    - Administración de un VPS en DigitalOcean, alojando los servicios de VPN, NGINX y DNS público (registros NS, A, CNAME) que soportan todas las plataformas anteriores.
+
+    - Responsable principal de aproximadamente 7 plataformas de proveedores para routers, sistemas MDVR y chips telefónicos M2M.
+
+    - Coordinación de un equipo de 4 técnicos en instalación de equipos, mantención en terreno y reparación de hardware y software en laboratorio.
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Ingeniero Soporte TI], UmbralDigital -- Santiago, Chile
+
+  ],
+  [
+    Ago 2022 – presente
+
+  ],
+  main-column-second-row: [
+    - Desarrollo de plataforma integrada para monitoreo de redes wifi a bordo de buses RED.
+
+    - Gestión de aplicación web para control de operaciones de bodega frutícola.
+
+    - Desarrollo de aplicación web con MySQL y PHP.
+
+    - Asistencia técnica informática en línea a clientes.
+
+    - Mantención de software y hardware a notebooks, computadores e impresoras.
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Maestro Mayor Eléctrico], Einex S.A (Echeverría Izquierdo\/Nexxo) -- Santiago, Chile
+
+  ],
+  [
+    Feb 2022 – Ago 2022
+
+  ],
+  main-column-second-row: [
+    - Refacción, instalación y conexionado de tableros eléctricos de faena. Mantención eléctrica de herramientas y faena.
+
+    - Conexionado de tableros de control, instrumentación, fuerza y PLC.
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Ingeniero de Desarrollo e Integración], #link("https://www.srl.cl/empresa/")[SRL] -- Santiago, Chile
+
+  ],
+  [
+    Ago 2019 – Dic 2020
+
+  ],
+  main-column-second-row: [
+    - Despliegue de plataforma IoT en AWS para administrar y monitorear 450 routers 3G\/4G en buses de #link("https://www.red.cl/")[Red].
+
+    - Supervisión de equipo de 5 técnicos en la instalación y programación de equipos CCTV y routers 3G\/4G en 200 buses de Subus.
+
+    - Soporte técnico en terreno de sistemas MDVR y routers 3G\/4G para 6 operadores de #link("https://www.red.cl/")[Red].
+
+    - Automatización de reportes usando Python y Macros Excel para conocer número de usuarios y tráfico de los routers 3G\/4G.
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[Práctica Profesional], South Wind S.A
+
+  ],
+  [
+    Ene 2017 – Mar 2017
+
+  ],
+  main-column-second-row: [
+    - Desarrollo de app con Python y la API de OR-Tools de Google para optimización de rutas de reparto.
+
+    - Diseño de proceso logístico usando SAP y lectores de códigos de barra.
+
+  ],
+)
+
+== Certificaciones
+
+- #strong[#link("https://wlhttp.sec.cl/rnii/public/licencia/qr?o=f5fadb9edfac5b9324c6db95b80eebbe")[Licencia SEC Clase A]] Instalador Eléctrico
+
+- #strong[#link("https://www.freecodecamp.org/certification/fcc97b8767b-5a07-4487-b743-fd7d5742d505/data-analysis-with-python-v7")[Data Analysis with Python]] freeCodeCamp.org, Diciembre 2022
+
+- #strong[#link("https://www.coursera.org/learn/finanzas-empresariales")[Fundamentos de Finanzas Empresariales]] Coursera, Enero 2022
+
+== Educación
+
+#education-entry(
+  [
+    #strong[Pontificia Universidad Católica de Chile], B.Sc en Ingeniería Civil Eléctrica -- Santiago, Chile
+
+  ],
+  [
+    2012 – 2019
+
+  ],
+  main-column-second-row: [
+    - Cursos: Electrónica, Telecomunicaciones, Control Automático, Análisis Digital de Señales, Microcontroladores.
+
+  ],
+)
+
+== Experiencia Adicional
+
+- #strong[Ayudante de curso] Coordinador de curso Análisis de Sistemas, 2017-2018.
+
+- #strong[Delegado Estudiantil] Delegado DIE UC y miembro rama IEEE.
+
+== Habilidades
+
+#strong[Redes y Conectividad:] Routing, NAT\/Firewall, DNS, SSL\/TLS, OpenVPN, redes inalámbricas, conectividad celular 3G\/4G
+
+#strong[Sistemas e Infraestructura:] Linux, NGINX, VPS (DigitalOcean), AWS, administración de servidores
+
+#strong[Video y Telemetría:] CCTV, MDVR, streaming de video, FFmpeg
+
+#strong[Desarrollo y Datos:] Python, PHP, MySQL, HTML\/CSS, C, OpenCV, Matlab\/Simulink, Git, CLI, LaTeX
+
+#strong[Electricidad y Automatización:] Electricidad industrial, tableros de control y fuerza, instrumentación, PLC

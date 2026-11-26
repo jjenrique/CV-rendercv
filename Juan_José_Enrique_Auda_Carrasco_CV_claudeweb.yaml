@@ -1,0 +1,429 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Juan José Enrique Auda Carrasco
+  headline: Ingeniero Civil Electricista | Redes e Infraestructura | Conectividad IoT
+  location: Santiago, Chile
+  email: jjauda@uc.cl
+  photo:
+  phone: "+56996964945"
+  website: https://electricista.umbraldigital.cl/
+  social_networks:
+    - network: LinkedIn
+      username: jjauda
+    - network: GitHub
+      username: jjenrique
+  custom_connections:
+  sections:
+    Perfil:
+      - Ingeniero Civil Electricista (PUC) con más de cinco años desplegando y operando redes, infraestructura de servidores Linux y sistemas de video para flotas de transporte e instalaciones industriales. Combino el trabajo de campo —conectividad celular, CCTV, tableros e instrumentación— con el desarrollo de las plataformas web que los monitorean. Licencia SEC Clase A.
+    experiencia:
+      - company: '[SRL](https://www.srl.cl/empresa/)'
+        position: Ingeniero de Desarrollo e Integración
+        date:
+        start_date: 2024-08
+        end_date: 2026-02
+        location: Santiago, Chile
+        summary:
+        highlights:
+          - Desplegué la transmisión de cámaras CCTV a internet para más de 20 plantas de revisión técnica DEKRA, levantando los servicios de streaming en servidores locales y gestionando dominios públicos, DNS, routing, reglas de firewall y certificados SSL para acceso HTTPS.
+          - 'Desarrollé la aplicación de monitoreo de los routers 4G instalados en 626 buses de [Red](https://www.red.cl/), integrando las APIs de distintos fabricantes con métricas propias en una base de datos SQL y un dashboard web de estado de conexión, tiempo en línea y usuarios conectados.'
+          - Diseñé y operé la red VPN de acceso remoto a los servidores y routers 4G de la flota, incluyendo emisión y gestión de certificados SSL, servidor DNS local y reglas de firewall.
+          - Administré el VPS en DigitalOcean que concentra los servicios de VPN, NGINX y DNS público (registros NS, A y CNAME) sobre los que operan todas las plataformas anteriores.
+          - Fui responsable técnico de las 7 plataformas de proveedores de routers, sistemas MDVR y chips M2M utilizadas por la operación.
+          - Coordiné un equipo de 4 técnicos en instalación de equipos, mantención en terreno y reparación de hardware y software en laboratorio.
+
+      - company: UmbralDigital
+        position: Ingeniero de Soporte TI y Desarrollo
+        date:
+        start_date: 2022-08
+        end_date: present
+        location: Santiago, Chile
+        summary:
+        highlights:
+          - 'Desarrollo y mantengo una plataforma integrada de monitoreo de las redes WiFi a bordo de buses de [Red](https://www.red.cl/).'
+          - Construyo aplicaciones web con PHP y MySQL, entre ellas el sistema de control de operaciones de una bodega frutícola, del que además gestiono la operación diaria.
+          - Entrego soporte técnico remoto a clientes y mantención de software y hardware en notebooks, computadores e impresoras.
+      - company: Einex S.A (Echeverría Izquierdo/Nexxo)
+        position: Maestro Mayor Eléctrico
+        date:
+        start_date: 2022-02
+        end_date: 2022-08
+        location: Santiago, Chile
+        summary:
+        highlights:
+          - Refaccioné, instalé y conecté tableros eléctricos de faena, y mantuve la instalación eléctrica y las herramientas del proyecto.
+          - Ejecuté el conexionado de tableros de control, instrumentación, fuerza y PLC.
+      - company: '[SRL](https://www.srl.cl/empresa/)'
+        position: Ingeniero de Desarrollo e Integración
+        date:
+        start_date: 2019-08
+        end_date: 2020-12
+        location: Santiago, Chile
+        summary:
+        highlights:
+          - 'Desplegué una plataforma IoT en AWS para administrar y monitorear 450 routers 3G/4G instalados en buses de [Red](https://www.red.cl/).'
+          - Supervisé a 5 técnicos en la instalación y programación de equipos CCTV y routers 3G/4G en 200 buses de Subus.
+          - 'Entregué soporte técnico en terreno de sistemas MDVR y routers 3G/4G a 6 operadores de [Red](https://www.red.cl/).'
+          - Automaticé con Python y macros de Excel los reportes de número de usuarios y tráfico de los routers 3G/4G.
+      - company: South Wind S.A
+        position: Práctica Profesional
+        date:
+        start_date: 2017-01
+        end_date: 2017-03
+        location: Santiago, Chile
+        summary:
+        highlights:
+          - Desarrollé una aplicación de optimización de rutas de reparto en Python con la API OR-Tools de Google.
+          - Diseñé el proceso logístico de bodega con SAP y lectores de código de barras.
+    certificaciones:
+      - bullet: '**[Licencia SEC Clase A](https://wlhttp.sec.cl/rnii/public/licencia/qr?o=f5fadb9edfac5b9324c6db95b80eebbe)** — Instalador Eléctrico, Superintendencia de Electricidad y Combustibles'
+      - bullet: '**[Data Analysis with Python](https://www.freecodecamp.org/certification/fcc97b8767b-5a07-4487-b743-fd7d5742d505/data-analysis-with-python-v7)** — freeCodeCamp, diciembre 2022'
+      - bullet: '**[Fundamentos de Finanzas Empresariales](https://www.coursera.org/learn/finanzas-empresariales)** — Coursera, enero 2022'
+    educación:
+      - institution: Pontificia Universidad Católica de Chile
+        area: Ingeniería Civil Eléctrica
+        degree:
+        date:
+        start_date: 2012
+        end_date: 2019
+        location: Santiago, Chile
+        summary:
+        highlights:
+          - Título profesional de Ingeniero Civil Electricista, mención Telecomunicaciones.
+          - 'Cursos relevantes: telecomunicaciones, electrónica, control automático, análisis digital de señales y microcontroladores.'
+    experiencia_adicional:
+      - bullet: '**Ayudante y coordinador de curso** — Análisis de Sistemas, Universidad Católica, 2017-2018.'
+      - bullet: '**Delegado estudiantil** — Delegado DIE UC y miembro de la rama IEEE.'
+    habilidades:
+      - label: Redes y Conectividad
+        details: Routing, NAT/Firewall, DNS, SSL/TLS, OpenVPN, redes inalámbricas, conectividad celular 3G/4G
+      - label: Sistemas e Infraestructura
+        details: Linux, NGINX, VPS (DigitalOcean), AWS, administración de servidores
+      - label: Video y Telemetría
+        details: CCTV, MDVR, streaming de video, FFmpeg
+      - label: Desarrollo y Datos
+        details: Python, PHP, MySQL, HTML/CSS, C, OpenCV, Matlab/Simulink, Git, CLI, LaTeX
+      - label: Electricidad y Automatización
+        details: Electricidad industrial, tableros de control y fuerza, instrumentación, PLC
+    # Sección opcional sugerida: agrégala cuando tengas 2-3 proyectos propios
+    # documentados (laboratorio OT, sitio personal, herramientas publicadas en GitHub).
+    # proyectos:
+    #   - name: Nombre del proyecto
+    #     date:
+    #     start_date:
+    #     end_date:
+    #     summary:
+    #     highlights:
+    #       - Qué construiste, con qué stack y qué resultado obtuviste.
+design:
+  theme: engineeringclassic
+  page:
+    size: us-letter
+    top_margin: 0.7in
+    bottom_margin: 0.7in
+    left_margin: 0.7in
+    right_margin: 0.7in
+    show_footer: true
+    show_top_note: true
+  colors:
+    body: rgb(0, 0, 0)
+    name: rgb(0, 79, 144)
+    headline: rgb(0, 79, 144)
+    connections: rgb(0, 79, 144)
+    section_titles: rgb(0, 79, 144)
+    links: rgb(0, 79, 144)
+    footer: rgb(128, 128, 128)
+    top_note: rgb(128, 128, 128)
+  typography:
+    line_spacing: 0.6em
+    alignment: justified
+    date_and_location_column_alignment: right
+    font_family:
+      body: Raleway
+      name: Raleway
+      headline: Raleway
+      connections: Raleway
+      section_titles: Raleway
+    font_size:
+      body: 10pt
+      name: 30pt
+      headline: 10pt
+      connections: 10pt
+      section_titles: 1.4em
+    small_caps:
+      name: false
+      headline: false
+      connections: false
+      section_titles: false
+    bold:
+      name: false
+      headline: false
+      connections: false
+      section_titles: false
+  links:
+    underline: false
+    show_external_link_icon: false
+  header:
+    alignment: left
+    photo_width: 3.5cm
+    photo_position: left
+    photo_space_left: 0.4cm
+    photo_space_right: 0.4cm
+    space_below_name: 0.7cm
+    space_below_headline: 0.7cm
+    space_below_connections: 0.7cm
+    connections:
+      phone_number_format: national
+      hyperlink: true
+      show_icons: true
+      display_urls_instead_of_usernames: false
+      separator: ''
+      space_between_connections: 0.5cm
+  section_titles:
+    type: with_full_line
+    line_thickness: 0.5pt
+    space_above: 0.5cm
+    space_below: 0.3cm
+  sections:
+    allow_page_break: true
+    space_between_regular_entries: 1.2em
+    space_between_text_based_entries: 0.3em
+    show_time_spans_in: []
+  entries:
+    date_and_location_width: 4.15cm
+    side_space: 0.2cm
+    space_between_columns: 0.1cm
+    allow_page_break: false
+    short_second_row: false
+    degree_width: 1cm
+    summary:
+      space_above: 0.12cm
+      space_left: 0cm
+    highlights:
+      bullet: •
+      nested_bullet: •
+      space_left: 0cm
+      space_above: 0.12cm
+      space_between_items: 0.12cm
+      space_between_bullet_and_text: 0.5em
+  templates:
+    footer: '*NAME -- PAGE_NUMBER/TOTAL_PAGES*'
+    top_note: '*LAST_UPDATED CURRENT_DATE*'
+    single_date: MONTH_ABBREVIATION YEAR
+    date_range: START_DATE – END_DATE
+    time_span: HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS
+    one_line_entry:
+      main_column: '**LABEL:** DETAILS'
+    education_entry:
+      main_column: |-
+        **INSTITUTION**, DEGREE_WITH_AREA -- LOCATION
+        SUMMARY
+        HIGHLIGHTS
+      degree_column:
+      date_and_location_column: DATE
+    normal_entry:
+      main_column: |-
+        **NAME** -- **LOCATION**
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: DATE
+    experience_entry:
+      main_column: |-
+        **POSITION**, COMPANY -- LOCATION
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: DATE
+    publication_entry:
+      main_column: |-
+        **TITLE**
+        SUMMARY
+        AUTHORS
+        URL (JOURNAL)
+      date_and_location_column: DATE
+
+  
+  #theme: classic
+  # page:
+  #   size: us-letter
+  #   top_margin: 0.7in
+  #   bottom_margin: 0.7in
+  #   left_margin: 0.7in
+  #   right_margin: 0.7in
+  #   show_footer: true
+  #   show_top_note: true
+  # colors:
+  #   body: rgb(0, 0, 0)
+  #   name: rgb(0, 79, 144)
+  #   headline: rgb(0, 79, 144)
+  #   connections: rgb(0, 79, 144)
+  #   section_titles: rgb(0, 79, 144)
+  #   links: rgb(0, 79, 144)
+  #   footer: rgb(128, 128, 128)
+  #   top_note: rgb(128, 128, 128)
+  # typography:
+  #   line_spacing: 0.6em
+  #   alignment: justified
+  #   date_and_location_column_alignment: right
+  #   font_family:
+  #     body: Source Sans 3
+  #     name: Source Sans 3
+  #     headline: Source Sans 3
+  #     connections: Source Sans 3
+  #     section_titles: Source Sans 3
+  #   font_size:
+  #     body: 10pt
+  #     name: 30pt
+  #     headline: 10pt
+  #     connections: 10pt
+  #     section_titles: 1.4em
+  #   small_caps:
+  #     name: false
+  #     headline: false
+  #     connections: false
+  #     section_titles: false
+  #   bold:
+  #     name: true
+  #     headline: false
+  #     connections: false
+  #     section_titles: true
+  # links:
+  #   underline: false
+  #   show_external_link_icon: false
+  # header:
+  #   alignment: center
+  #   photo_width: 3.5cm
+  #   photo_position: left
+  #   photo_space_left: 0.4cm
+  #   photo_space_right: 0.4cm
+  #   space_below_name: 0.7cm
+  #   space_below_headline: 0.7cm
+  #   space_below_connections: 0.7cm
+  #   connections:
+  #     phone_number_format: national
+  #     hyperlink: true
+  #     show_icons: true
+  #     display_urls_instead_of_usernames: false
+  #     separator: ''
+  #     space_between_connections: 0.5cm
+  # section_titles:
+  #   type: with_partial_line
+  #   line_thickness: 0.5pt
+  #   space_above: 0.5cm
+  #   space_below: 0.3cm
+  # sections:
+  #   allow_page_break: true
+  #   space_between_regular_entries: 1.2em
+  #   space_between_text_based_entries: 0.3em
+  #   show_time_spans_in:
+  #     - experience
+  # entries:
+  #   date_and_location_width: 4.15cm
+  #   side_space: 0.2cm
+  #   space_between_columns: 0.1cm
+  #   allow_page_break: false
+  #   short_second_row: true
+  #   degree_width: 1cm
+  #   summary:
+  #     space_above: 0cm
+  #     space_left: 0cm
+  #   highlights:
+  #     bullet: •
+  #     nested_bullet: •
+  #     space_left: 0.15cm
+  #     space_above: 0cm
+  #     space_between_items: 0cm
+  #     space_between_bullet_and_text: 0.5em
+  # templates:
+  #   footer: '*NAME -- PAGE_NUMBER/TOTAL_PAGES*'
+  #   top_note: '*LAST_UPDATED CURRENT_DATE*'
+  #   single_date: MONTH_ABBREVIATION YEAR
+  #   date_range: START_DATE – END_DATE
+  #   time_span: HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS
+  #   one_line_entry:
+  #     main_column: '**LABEL:** DETAILS'
+  #   education_entry:
+  #     main_column: |-
+  #       **INSTITUTION**, AREA
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     degree_column: '**DEGREE**'
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   normal_entry:
+  #     main_column: |-
+  #       **NAME**
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   experience_entry:
+  #     main_column: |-
+  #       **COMPANY**, POSITION
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   publication_entry:
+  #     main_column: |-
+  #       **TITLE**
+  #       SUMMARY
+  #       AUTHORS
+  #       URL (JOURNAL)
+  #     date_and_location_column: DATE
+locale:
+  language: spanish
+  # last_updated: Last updated in
+  # month: month
+  # months: months
+  # year: year
+  # years: years
+  # present: present
+  # phrases:
+  #   degree_with_area: DEGREE in AREA
+  # month_abbreviations:
+  #   - Jan
+  #   - Feb
+  #   - Mar
+  #   - Apr
+  #   - May
+  #   - June
+  #   - July
+  #   - Aug
+  #   - Sept
+  #   - Oct
+  #   - Nov
+  #   - Dec
+  # month_names:
+  #   - January
+  #   - February
+  #   - March
+  #   - April
+  #   - May
+  #   - June
+  #   - July
+  #   - August
+  #   - September
+  #   - October
+  #   - November
+  #   - December
+settings:
+  current_date: today
+  render_command:
+    output_folder: rendercv_output_claudeweb
+    design:
+    locale:
+    typst_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.typ
+    pdf_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.pdf
+    markdown_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.md
+    html_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.html
+    png_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.png
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: false
+  bold_keywords: []
+  pdf_title: NAME - CV
