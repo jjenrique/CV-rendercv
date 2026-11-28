@@ -6,7 +6,7 @@
   name: "Juan José Enrique Auda Carrasco",
   title: "Juan José Enrique Auda Carrasco - CV",
   footer: context { [#emph[Juan José Enrique Auda Carrasco -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Última actualización Ago 2026] ],
+  top-note: [ #emph[Última actualización Nov 2026] ],
   locale-catalog-language: "es",
   text-direction: ltr,
   page-size: "us-letter",
@@ -80,8 +80,8 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 8,
-    day: 7,
+    month: 11,
+    day: 28,
   ),
 )
 
@@ -110,16 +110,20 @@ Ingeniero Civil Electricista con experiencia en redes y comunicaciones, infraest
   [
     #strong[Ingeniero de Desarrollo e Integración], #link("https://www.srl.cl/empresa/")[SRL] -- Santiago, Chile
 
-  ],
-  [
-    Ago 2024 – Feb 2026
-
-  ],
-  main-column-second-row: [
     - Implementación de transmisión de cámaras CCTV a internet para más de 20 plantas de revisión técnica DEKRA: desarrollo de servicios locales en servidores para streaming de video, y gestión de dominios públicos, DNS, routing, reglas de firewall y certificados SSL para acceso HTTPS.
 
     - Desarrollo de app de monitoreo para routers 4G instalados de 626 buses de RED : integración entre APIs de distintos fabricantes y métricas propias en una base de datos SQL, con dashboard web para estado de conexión, tiempo de conexión y usuarios conectados.
 
+  ],
+  [
+    Ago 2024 – Feb 2026
+
+    
+
+    1 año 7 meses
+
+  ],
+  main-column-second-row: [
     - Desarrollo de red VPN para acceso remoto a servidores y routers 4G de buses RED, con gestión de certificados SSL, servidor DNS local y reglas de firewall.
 
     - Administración de un VPS en DigitalOcean, alojando los servicios de VPN, NGINX y DNS público (registros NS, A, CNAME) que soportan todas las plataformas anteriores.
@@ -135,16 +139,20 @@ Ingeniero Civil Electricista con experiencia en redes y comunicaciones, infraest
   [
     #strong[Ingeniero Soporte TI], UmbralDigital -- Santiago, Chile
 
-  ],
-  [
-    Ago 2022 – presente
-
-  ],
-  main-column-second-row: [
     - Desarrollo de plataforma integrada para monitoreo de redes wifi a bordo de buses RED.
 
     - Gestión de aplicación web para control de operaciones de bodega frutícola.
 
+  ],
+  [
+    Ago 2022 – presente
+
+    
+
+    4 años 5 meses
+
+  ],
+  main-column-second-row: [
     - Desarrollo de aplicación web con MySQL y PHP.
 
     - Asistencia técnica informática en línea a clientes.
@@ -158,16 +166,20 @@ Ingeniero Civil Electricista con experiencia en redes y comunicaciones, infraest
   [
     #strong[Maestro Mayor Eléctrico], Einex S.A (Echeverría Izquierdo\/Nexxo) -- Santiago, Chile
 
-  ],
-  [
-    Feb 2022 – Ago 2022
-
-  ],
-  main-column-second-row: [
     - Refacción, instalación y conexionado de tableros eléctricos de faena. Mantención eléctrica de herramientas y faena.
 
     - Conexionado de tableros de control, instrumentación, fuerza y PLC.
 
+  ],
+  [
+    Feb 2022 – Ago 2022
+
+    
+
+    7 meses
+
+  ],
+  main-column-second-row: [
   ],
 )
 
@@ -175,16 +187,20 @@ Ingeniero Civil Electricista con experiencia en redes y comunicaciones, infraest
   [
     #strong[Ingeniero de Desarrollo e Integración], #link("https://www.srl.cl/empresa/")[SRL] -- Santiago, Chile
 
-  ],
-  [
-    Ago 2019 – Dic 2020
-
-  ],
-  main-column-second-row: [
     - Despliegue de plataforma IoT en AWS para administrar y monitorear 450 routers 3G\/4G en buses de #link("https://www.red.cl/")[Red].
 
     - Supervisión de equipo de 5 técnicos en la instalación y programación de equipos CCTV y routers 3G\/4G en 200 buses de Subus.
 
+  ],
+  [
+    Ago 2019 – Dic 2020
+
+    
+
+    1 año 5 meses
+
+  ],
+  main-column-second-row: [
     - Soporte técnico en terreno de sistemas MDVR y routers 3G\/4G para 6 operadores de #link("https://www.red.cl/")[Red].
 
     - Automatización de reportes usando Python y Macros Excel para conocer número de usuarios y tráfico de los routers 3G\/4G.
@@ -196,16 +212,20 @@ Ingeniero Civil Electricista con experiencia en redes y comunicaciones, infraest
   [
     #strong[Práctica Profesional], South Wind S.A
 
-  ],
-  [
-    Ene 2017 – Mar 2017
-
-  ],
-  main-column-second-row: [
     - Desarrollo de app con Python y la API de OR-Tools de Google para optimización de rutas de reparto.
 
     - Diseño de proceso logístico usando SAP y lectores de códigos de barra.
 
+  ],
+  [
+    Ene 2017 – Mar 2017
+
+    
+
+    2 meses
+
+  ],
+  main-column-second-row: [
   ],
 )
 
@@ -242,12 +262,16 @@ Ingeniero Civil Electricista con experiencia en redes y comunicaciones, infraest
 
 == Habilidades
 
-#strong[Redes y Conectividad:] Routing, NAT\/Firewall, DNS, SSL\/TLS, OpenVPN, redes inalámbricas, conectividad celular 3G\/4G
+#strong[Redes y conectividad (avanzado):] Routing, NAT y port forwarding, firewall, DNS público y local (BIND9), SSL\/TLS, VPN (OpenVPN), conectividad celular 3G\/4G y M2M
 
-#strong[Sistemas e Infraestructura:] Linux, NGINX, VPS (DigitalOcean), AWS, administración de servidores
+#strong[Sistemas e infraestructura (avanzado):] Linux, NGINX, administración de servidores, VPS (DigitalOcean)
 
-#strong[Video y Telemetría:] CCTV, MDVR, streaming de video, FFmpeg
+#strong[Video y telemetría (avanzado):] CCTV, NVR\/MDVR, streaming de video, FFmpeg
 
-#strong[Desarrollo y Datos:] Python, PHP, MySQL, HTML\/CSS, C, OpenCV, Matlab\/Simulink, Git, CLI, LaTeX
+#strong[Desarrollo y datos (intermedio):] Python (análisis de datos, automatización, APIs), SQL (MySQL), PHP, Django, Git, GitHub Actions (CI\/CD), HTML\/CSS, LaTeX
 
-#strong[Electricidad y Automatización:] Electricidad industrial, tableros de control y fuerza, instrumentación, PLC
+#strong[Cloud e IoT (intermedio):] Amazon Web Services (AWS IoT), redes Wi-Fi, microcontroladores (ESP32\/ESP8266)
+
+#strong[Electricidad y automatización (intermedio):] Electricidad industrial, tableros de control y fuerza, instrumentación, PLC
+
+#strong[Otras herramientas (básico):] C, OpenCV, Matlab\/Simulink
