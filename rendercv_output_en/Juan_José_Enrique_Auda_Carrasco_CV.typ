@@ -6,7 +6,7 @@
   name: "Juan José Enrique Auda Carrasco",
   title: "Juan José Enrique Auda Carrasco - CV",
   footer: context { [#emph[Juan José Enrique Auda Carrasco -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Aug 2026] ],
+  top-note: [ #emph[Last updated in Nov 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "us-letter",
@@ -80,15 +80,15 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 8,
-    day: 4,
+    month: 11,
+    day: 28,
   ),
 )
 
 
 = Juan José Enrique Auda Carrasco
 
-  #headline([Electrical Civil Engineer | Communications | Automation])
+  #headline([Electrical Engineer | Networking | Automation])
 
 #connections(
   [#connection-with-icon("location-dot")[Santiago, Chile]],
@@ -100,21 +100,54 @@
 )
 
 
+== Profile
+
+Electrical Engineer with experience in networking and communications, server infrastructure, video systems, data analysis, automation, artificial intelligence and software development. Passionate about technology and innovation, with strong programming and complex problem-solving skills.
+
 == Experience
+
+#regular-entry(
+  [
+    #strong[#link("https://www.srl.cl/empresa/")[SRL]], Development & Integration Engineer
+
+    - Implemented internet streaming of CCTV cameras for 20+ DEKRA vehicle inspection stations: built on-premise server services for video streaming and managed public domains, DNS, routing, firewall rules and SSL certificates for HTTPS access.
+
+    - Developed a monitoring app for the 4G routers installed on 626 RED buses: integrated APIs from multiple vendors with custom metrics in a SQL database, with a web dashboard showing connection status, connection time and connected users.
+
+    - Built a VPN for remote access to servers and 4G routers on RED buses, including SSL certificate management, a local DNS server and firewall rules.
+
+    - Administered a DigitalOcean VPS hosting the VPN, NGINX and public DNS (NS, A, CNAME records) services that support all of the platforms above.
+
+    - Primary owner of about 7 vendor platforms for routers, MDVR systems and M2M SIM cards.
+
+    - Coordinated a team of 4 technicians in equipment installation, field maintenance, and hardware and software repair in the lab.
+
+  ],
+  [
+    Santiago, Chile
+
+    Aug 2024 – Feb 2026
+
+    
+
+    1 year 7 months
+
+  ],
+)
 
 #regular-entry(
   [
     #strong[UmbralDigital], IT Support Engineer
 
-    - Developed an integrated platform for monitoring WiFi networks aboard RED buses.
+    - Developed an integrated platform for monitoring Wi-Fi networks aboard RED buses.
 
     - Managed a web application for controlling fruit warehouse operations.
 
     - Developed a web application using MySQL and PHP.
 
-    - Provided online technical support to customers.
+    - Provided online IT support to clients.
 
-    - Maintained software and hardware for laptops, computers, and printers.
+    - Maintained software and hardware for laptops, desktop computers and printers.
 
   ],
   [
@@ -124,18 +157,18 @@
 
     
 
-    4 years 1 month
+    4 years 5 months
 
   ],
 )
 
 #regular-entry(
   [
-    #strong[Einex S.A (Echeverría Izquierdo\/Nexxo)], Master Electrician
+    #strong[Einex S.A (Echeverría Izquierdo\/Nexxo)], Electrical Foreman
 
-    - Repair, installation, and wiring of electrical panels on job sites. Electrical maintenance of tools and site equipment.
+    - Refurbishment, installation and wiring of job-site electrical panels. Electrical maintenance of tools and site equipment.
 
-    - Wiring of control, instrumentation, power, and PLC panels.
+    - Wiring of control, instrumentation, power and PLC panels.
 
   ],
   [
@@ -156,11 +189,11 @@
 
     - Deployed an IoT platform on AWS to manage and monitor 450 3G\/4G routers on #link("https://www.red.cl/")[Red] buses.
 
-    - Supervised a team of 5 technicians in the installation and programming of CCTV equipment and 3G\/4G routers on 200 Subus buses.
+    - Supervised a team of 5 technicians installing and configuring CCTV equipment and 3G\/4G routers on 200 Subus buses.
 
     - Provided on-site technical support for MDVR systems and 3G\/4G routers for 6 #link("https://www.red.cl/")[Red] operators.
 
-    - Automated reporting using Python and Excel macros to track user counts and traffic on 3G\/4G routers.
+    - Automated reporting with Python and Excel macros to track user counts and traffic on 3G\/4G routers.
 
   ],
   [
@@ -206,7 +239,7 @@
 
 #education-entry(
   [
-    #strong[Pontificia Universidad Católica de Chile], Electrical Civil Engineering
+    #strong[Pontificia Universidad Católica de Chile], Electrical Engineering
 
     - Coursework: Electronics, Telecommunications, Automatic Control, Digital Signal Analysis, Microcontrollers.
 
@@ -230,10 +263,16 @@
 
 == Skills
 
-#strong[Languages & Tools:] Matlab\/Simulink, Python, OpenCV, C, LaTeX, Git, CLI
+#strong[Networking & Connectivity (advanced):] Routing, NAT and port forwarding, firewall, public and local DNS (BIND9), SSL\/TLS, VPN (OpenVPN), 3G\/4G cellular and M2M connectivity
 
-#strong[Web Development:] HTML\/CSS, MySQL, PHP, AWS
+#strong[Systems & Infrastructure (advanced):] Linux, NGINX, server administration, VPS (DigitalOcean)
 
-#strong[Networking:] Networking, Wireless Networks, CCTV
+#strong[Video & Telemetry (advanced):] CCTV, NVR\/MDVR, video streaming, FFmpeg
 
-#strong[Industrial Electricity:] Industrial Electricity, PLC
+#strong[Development & Data (intermediate):] Python (data analysis, automation, APIs), SQL (MySQL), PHP, Django, Git, GitHub Actions (CI\/CD), HTML\/CSS, LaTeX
+
+#strong[Cloud & IoT (intermediate):] Amazon Web Services (AWS IoT), Wi-Fi networks, microcontrollers (ESP32\/ESP8266)
+
+#strong[Electrical & Automation (intermediate):] Industrial electrical systems, control and power panels, instrumentation, PLC
+
+#strong[Other Tools (basic):] C, OpenCV, Matlab\/Simulink

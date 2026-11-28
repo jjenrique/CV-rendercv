@@ -8,7 +8,34 @@
 - GitHub: [jjenrique](https://github.com/jjenrique)
 
 
+# Profile
+Electrical Engineer with experience in networking and communications, server infrastructure, video systems, data analysis, automation, artificial intelligence and software development. Passionate about technology and innovation, with strong programming and complex problem-solving skills.
+
 # Experience
+## **[SRL](https://www.srl.cl/empresa/)**, Development & Integration Engineer
+
+Santiago, Chile
+
+Aug 2024 – Feb 2026
+
+
+
+1 year 7 months
+
+- Implemented internet streaming of CCTV cameras for 20+ DEKRA vehicle inspection stations: built on-premise server services for video streaming and managed public domains, DNS, routing, firewall rules and SSL certificates for HTTPS access.
+
+- Developed a monitoring app for the 4G routers installed on 626 RED buses: integrated APIs from multiple vendors with custom metrics in a SQL database, with a web dashboard showing connection status, connection time and connected users.
+
+- Built a VPN for remote access to servers and 4G routers on RED buses, including SSL certificate management, a local DNS server and firewall rules.
+
+- Administered a DigitalOcean VPS hosting the VPN, NGINX and public DNS (NS, A, CNAME records) services that support all of the platforms above.
+
+- Primary owner of about 7 vendor platforms for routers, MDVR systems and M2M SIM cards.
+
+- Coordinated a team of 4 technicians in equipment installation, field maintenance, and hardware and software repair in the lab.
+
+
+
 ## **UmbralDigital**, IT Support Engineer
 
 Santiago, Chile
@@ -17,21 +44,21 @@ Aug 2022 – present
 
 
 
-4 years 1 month
+4 years 5 months
 
-- Developed an integrated platform for monitoring WiFi networks aboard RED buses.
+- Developed an integrated platform for monitoring Wi-Fi networks aboard RED buses.
 
 - Managed a web application for controlling fruit warehouse operations.
 
 - Developed a web application using MySQL and PHP.
 
-- Provided online technical support to customers.
+- Provided online IT support to clients.
 
-- Maintained software and hardware for laptops, computers, and printers.
+- Maintained software and hardware for laptops, desktop computers and printers.
 
 
 
-## **Einex S.A (Echeverría Izquierdo/Nexxo)**, Master Electrician
+## **Einex S.A (Echeverría Izquierdo/Nexxo)**, Electrical Foreman
 
 Santiago, Chile
 
@@ -41,9 +68,9 @@ Feb 2022 – Aug 2022
 
 7 months
 
-- Repair, installation, and wiring of electrical panels on job sites. Electrical maintenance of tools and site equipment.
+- Refurbishment, installation and wiring of job-site electrical panels. Electrical maintenance of tools and site equipment.
 
-- Wiring of control, instrumentation, power, and PLC panels.
+- Wiring of control, instrumentation, power and PLC panels.
 
 
 
@@ -59,11 +86,11 @@ Aug 2019 – Dec 2020
 
 - Deployed an IoT platform on AWS to manage and monitor 450 3G/4G routers on [Red](https://www.red.cl/) buses.
 
-- Supervised a team of 5 technicians in the installation and programming of CCTV equipment and 3G/4G routers on 200 Subus buses.
+- Supervised a team of 5 technicians installing and configuring CCTV equipment and 3G/4G routers on 200 Subus buses.
 
 - Provided on-site technical support for MDVR systems and 3G/4G routers for 6 [Red](https://www.red.cl/) operators.
 
-- Automated reporting using Python and Excel macros to track user counts and traffic on 3G/4G routers.
+- Automated reporting with Python and Excel macros to track user counts and traffic on 3G/4G routers.
 
 
 
@@ -89,7 +116,7 @@ Jan 2017 – Mar 2017
 - **[Business Finance Fundamentals](https://www.coursera.org/learn/finanzas-empresariales)** Coursera, January 2022
 
 # Education
-## **Pontificia Universidad Católica de Chile**, Electrical Civil Engineering
+## **Pontificia Universidad Católica de Chile**, Electrical Engineering
 
 **B.Sc**
 
@@ -109,10 +136,16 @@ Santiago, Chile
 - **Student Representative** DIE UC Delegate and IEEE branch member.
 
 # Skills
-**Languages & Tools:** Matlab/Simulink, Python, OpenCV, C, LaTeX, Git, CLI
+**Networking & Connectivity (advanced):** Routing, NAT and port forwarding, firewall, public and local DNS (BIND9), SSL/TLS, VPN (OpenVPN), 3G/4G cellular and M2M connectivity
 
-**Web Development:** HTML/CSS, MySQL, PHP, AWS
+**Systems & Infrastructure (advanced):** Linux, NGINX, server administration, VPS (DigitalOcean)
 
-**Networking:** Networking, Wireless Networks, CCTV
+**Video & Telemetry (advanced):** CCTV, NVR/MDVR, video streaming, FFmpeg
 
-**Industrial Electricity:** Industrial Electricity, PLC
+**Development & Data (intermediate):** Python (data analysis, automation, APIs), SQL (MySQL), PHP, Django, Git, GitHub Actions (CI/CD), HTML/CSS, LaTeX
+
+**Cloud & IoT (intermediate):** Amazon Web Services (AWS IoT), Wi-Fi networks, microcontrollers (ESP32/ESP8266)
+
+**Electrical & Automation (intermediate):** Industrial electrical systems, control and power panels, instrumentation, PLC
+
+**Other Tools (basic):** C, OpenCV, Matlab/Simulink

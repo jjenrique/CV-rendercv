@@ -95,17 +95,25 @@ cv:
     experiencia_adicional:
       - bullet: '**Ayudante de curso** Coordinador de curso Análisis de Sistemas, 2017-2018.'
       - bullet: '**Delegado Estudiantil** Delegado DIE UC y miembro rama IEEE.'
+    # Escala de nivel usada en esta sección:
+    #   avanzado   = en producción, diagnostico fallas no triviales y diseño la solución
+    #   intermedio = lo uso de forma autónoma en proyectos reales
+    #   básico     = lo he usado con guía, en cursos o laboratorio
     habilidades:
-      - label: Redes y Conectividad
-        details: Routing, NAT/Firewall, DNS, SSL/TLS, OpenVPN, redes inalámbricas, conectividad celular 3G/4G
-      - label: Sistemas e Infraestructura
-        details: Linux, NGINX, VPS (DigitalOcean), AWS, administración de servidores
-      - label: Video y Telemetría
-        details: CCTV, MDVR, streaming de video, FFmpeg
-      - label: Desarrollo y Datos
-        details: Python, PHP, MySQL, HTML/CSS, C, OpenCV, Matlab/Simulink, Git, CLI, LaTeX
-      - label: Electricidad y Automatización
+      - label: Redes y conectividad (avanzado)
+        details: Routing, NAT y port forwarding, firewall, DNS público y local (BIND9), SSL/TLS, VPN (OpenVPN), conectividad celular 3G/4G y M2M
+      - label: Sistemas e infraestructura (avanzado)
+        details: Linux, NGINX, administración de servidores, VPS (DigitalOcean)
+      - label: Video y telemetría (avanzado)
+        details: CCTV, NVR/MDVR, streaming de video, FFmpeg
+      - label: Desarrollo y datos (intermedio)
+        details: Python (análisis de datos, automatización, APIs), SQL (MySQL), PHP, Django, Git, GitHub Actions (CI/CD), HTML/CSS, LaTeX
+      - label: Cloud e IoT (intermedio)
+        details: Amazon Web Services (AWS IoT), redes Wi-Fi, microcontroladores (ESP32/ESP8266)
+      - label: Electricidad y automatización (intermedio)
         details: Electricidad industrial, tableros de control y fuerza, instrumentación, PLC
+      - label: Otras herramientas (básico)
+        details: C, OpenCV, Matlab/Simulink
     # Sección opcional sugerida: agrégala cuando tengas 2-3 proyectos propios
     # documentados (laboratorio OT, sitio personal, herramientas publicadas en GitHub).
     # proyectos:
@@ -189,7 +197,8 @@ design:
     allow_page_break: true
     space_between_regular_entries: 1.2em
     space_between_text_based_entries: 0.3em
-    show_time_spans_in: []
+    show_time_spans_in:
+      - experiencia
   entries:
     date_and_location_width: 4.15cm
     side_space: 0.2cm
