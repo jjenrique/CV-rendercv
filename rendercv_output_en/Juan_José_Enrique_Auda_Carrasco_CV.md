@@ -9,7 +9,7 @@
 
 
 # Profile
-Electrical Engineer with experience in networking and communications, server infrastructure, video systems, data analysis, automation, artificial intelligence and software development. Passionate about technology and innovation, with strong programming and complex problem-solving skills.
+Electrical Engineer specialized in infrastructure and networking: Linux servers, VPN, DNS, video and telemetry in live operation, with 626 buses monitored and cameras from 20+ sites online. Electrical background with a SEC Class A license, control panels and PLC. In 2026 I added CI/CD with GitHub Actions, Cloudflare Workers and AI-assisted development with Claude Code in my own published projects.
 
 # Experience
 ## **[SRL](https://www.srl.cl/empresa/)**, Development & Integration Engineer
@@ -50,11 +50,7 @@ Aug 2022 – present
 
 - Managed a web application for controlling fruit warehouse operations.
 
-- Developed a web application using MySQL and PHP.
-
-- Provided online IT support to clients.
-
-- Maintained software and hardware for laptops, desktop computers and printers.
+- Developed a web application using MySQL and PHP, and provided technical support to clients.
 
 
 
@@ -104,9 +100,56 @@ Jan 2017 – Mar 2017
 
 - Developed an app using Python and Google's OR-Tools API for delivery route optimization.
 
-- Designed a logistics process using SAP and barcode readers.
 
 
+# Projects
+## **Telemetry API for automated growing**
+
+Nov 2026 – Dec 2026
+
+- PocketBase API that receives sensor readings from an ESP8266, running on a Linux VPS with NGINX and systemd.
+
+- Continuous deployment over SSH with a restricted key, pre-deploy backup, health check and automatic rollback.
+
+
+
+## **[IT job demand dashboard](https://getonbrd-dashboard.visor-libros.workers.dev) ([code](https://github.com/jjenrique/getonbrd-dashboard))**
+
+Nov 2026 – Dec 2026
+
+- Python, FastAPI and SQLite application that analyzes about 900 active job posts from the Get on Board API, with 170+ automated tests. Developed with Claude Code.
+
+- CI/CD with GitHub Actions: tests on every pull request, daily data updates and publishing to Cloudflare Workers, with the database in Workers KV.
+
+
+
+## **[Chipre Libros](https://chiprelibros.visor-libros.workers.dev) and [3D book viewer](https://visor-libros.visor-libros.workers.dev)**
+
+Dec 2026
+
+- Website for my custom-made book venture, with a 3D viewer to configure the book built with Next.js, TypeScript and Three.js. Both published on Cloudflare Workers.
+
+
+
+# Skills
+**Networking & Connectivity (advanced):** Routing, NAT and port forwarding, firewall, public and local DNS (BIND9), SSL/TLS, VPN (OpenVPN), 3G/4G cellular and M2M connectivity
+
+**Systems & Infrastructure (advanced):** Linux, NGINX, server administration, VPS (DigitalOcean)
+
+**Video & Telemetry (advanced):** CCTV, NVR/MDVR, video streaming, FFmpeg
+
+**Electrical & Automation (intermediate):** Industrial electrical systems, control and power panels, instrumentation, PLC
+
+**Cloud & IoT (intermediate):** Amazon Web Services (AWS IoT), Cloudflare (Workers, KV), Wi-Fi networks, microcontrollers (ESP32/ESP8266)
+
+**Development & CI/CD (intermediate):** Python (data analysis, automation, APIs), SQL (MySQL), PHP, Django, Git, GitHub Actions, Claude Code
+
+**Other Tools (basic):** Next.js, Three.js, FastAPI, C, OpenCV, Matlab/Simulink
+
+# Languages
+- **English B2** (university equivalency). Technical meetings with teams from the United States, Europe and Asia, and a work trip to Denmark.
+
+- **Spanish** (native).
 
 # Certifications
 - **[SEC Class A License](https://wlhttp.sec.cl/rnii/public/licencia/qr?o=f5fadb9edfac5b9324c6db95b80eebbe)** Electrical Installer
@@ -134,18 +177,3 @@ Santiago, Chile
 - **Teaching Assistant** Course Coordinator for Systems Analysis, 2017-2018.
 
 - **Student Representative** DIE UC Delegate and IEEE branch member.
-
-# Skills
-**Networking & Connectivity (advanced):** Routing, NAT and port forwarding, firewall, public and local DNS (BIND9), SSL/TLS, VPN (OpenVPN), 3G/4G cellular and M2M connectivity
-
-**Systems & Infrastructure (advanced):** Linux, NGINX, server administration, VPS (DigitalOcean)
-
-**Video & Telemetry (advanced):** CCTV, NVR/MDVR, video streaming, FFmpeg
-
-**Development & Data (intermediate):** Python (data analysis, automation, APIs), SQL (MySQL), PHP, Django, Git, GitHub Actions (CI/CD), HTML/CSS, LaTeX
-
-**Cloud & IoT (intermediate):** Amazon Web Services (AWS IoT), Wi-Fi networks, microcontrollers (ESP32/ESP8266)
-
-**Electrical & Automation (intermediate):** Industrial electrical systems, control and power panels, instrumentation, PLC
-
-**Other Tools (basic):** C, OpenCV, Matlab/Simulink

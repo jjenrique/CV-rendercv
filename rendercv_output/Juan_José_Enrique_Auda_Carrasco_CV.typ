@@ -6,14 +6,14 @@
   name: "Juan José Enrique Auda Carrasco",
   title: "Juan José Enrique Auda Carrasco - CV",
   footer: context { [#emph[Juan José Enrique Auda Carrasco -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Última actualización Nov 2026] ],
+  top-note: [ #emph[Última actualización Dic 2026] ],
   locale-catalog-language: "es",
   text-direction: ltr,
   page-size: "us-letter",
-  page-top-margin: 0.7in,
-  page-bottom-margin: 0.7in,
-  page-left-margin: 0.7in,
-  page-right-margin: 0.7in,
+  page-top-margin: 0.6in,
+  page-bottom-margin: 0.6in,
+  page-left-margin: 0.6in,
+  page-right-margin: 0.6in,
   page-show-footer: true,
   page-show-top-note: true,
   colors-body: rgb(0, 0, 0),
@@ -49,9 +49,9 @@
   links-show-external-link-icon: false,
   header-alignment: left,
   header-photo-width: 3.5cm,
-  header-space-below-name: 0.7cm,
-  header-space-below-headline: 0.7cm,
-  header-space-below-connections: 0.7cm,
+  header-space-below-name: 0.35cm,
+  header-space-below-headline: 0.35cm,
+  header-space-below-connections: 0.35cm,
   header-connections-hyperlink: true,
   header-connections-show-icons: true,
   header-connections-display-urls-instead-of-usernames: false,
@@ -80,15 +80,15 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 11,
-    day: 28,
+    month: 12,
+    day: 26,
   ),
 )
 
 
 = Juan José Enrique Auda Carrasco
 
-  #headline([Ingeniero Civil Electricista | Redes | Automatización])
+  #headline([Ingeniero Civil Electricista | Infraestructura y Redes | Automatización])
 
 #connections(
   [#connection-with-icon("location-dot")[Santiago, Chile]],
@@ -102,7 +102,7 @@
 
 == Perfil
 
-Ingeniero Civil Electricista con experiencia en redes y comunicaciones, infraestructura de servidores, sistemas de video, análisis de datos, automatización, inteligencia artificial y desarrollo de software. Apasionado por la tecnología y la innovación, con habilidades en programación y resolución de problemas complejos.
+Ingeniero Civil Electricista especializado en infraestructura y redes: servidores Linux, VPN, DNS, video y telemetría en operación real, con 626 buses monitoreados y cámaras de más de 20 plantas en línea. Base eléctrica con licencia SEC Clase A, tableros y PLC. En 2026 sumé CI\/CD con GitHub Actions, Cloudflare Workers y desarrollo asistido por IA con Claude Code en proyectos propios publicados.
 
 == Experiencia
 
@@ -112,7 +112,7 @@ Ingeniero Civil Electricista con experiencia en redes y comunicaciones, infraest
 
     - Implementación de transmisión de cámaras CCTV a internet para más de 20 plantas de revisión técnica DEKRA: desarrollo de servicios locales en servidores para streaming de video, y gestión de dominios públicos, DNS, routing, reglas de firewall y certificados SSL para acceso HTTPS.
 
-    - Desarrollo de app de monitoreo para routers 4G instalados de 626 buses de RED : integración entre APIs de distintos fabricantes y métricas propias en una base de datos SQL, con dashboard web para estado de conexión, tiempo de conexión y usuarios conectados.
+    - Desarrollo de app de monitoreo para routers 4G instalados de 626 buses de RED: integración entre APIs de distintos fabricantes y métricas propias en una base de datos SQL, con dashboard web para estado de conexión, tiempo de conexión y usuarios conectados.
 
   ],
   [
@@ -153,11 +153,7 @@ Ingeniero Civil Electricista con experiencia en redes y comunicaciones, infraest
 
   ],
   main-column-second-row: [
-    - Desarrollo de aplicación web con MySQL y PHP.
-
-    - Asistencia técnica informática en línea a clientes.
-
-    - Mantención de software y hardware a notebooks, computadores e impresoras.
+    - Desarrollo de aplicación web con MySQL y PHP, y soporte técnico a clientes.
 
   ],
 )
@@ -203,7 +199,7 @@ Ingeniero Civil Electricista con experiencia en redes y comunicaciones, infraest
   main-column-second-row: [
     - Soporte técnico en terreno de sistemas MDVR y routers 3G\/4G para 6 operadores de #link("https://www.red.cl/")[Red].
 
-    - Automatización de reportes usando Python y Macros Excel para conocer número de usuarios y tráfico de los routers 3G\/4G.
+    - Automatización de reportes de usuarios y tráfico de los routers con Python y macros de Excel.
 
   ],
 )
@@ -213,8 +209,6 @@ Ingeniero Civil Electricista con experiencia en redes y comunicaciones, infraest
     #strong[Práctica Profesional], South Wind S.A
 
     - Desarrollo de app con Python y la API de OR-Tools de Google para optimización de rutas de reparto.
-
-    - Diseño de proceso logístico usando SAP y lectores de códigos de barra.
 
   ],
   [
@@ -228,6 +222,77 @@ Ingeniero Civil Electricista con experiencia en redes y comunicaciones, infraest
   main-column-second-row: [
   ],
 )
+
+== Proyectos
+
+#regular-entry(
+  [
+    #strong[API de telemetría para cultivo automatizado]
+
+  ],
+  [
+    Nov 2026 – Dic 2026
+
+  ],
+  main-column-second-row: [
+    - API en PocketBase que recibe lecturas de sensores desde un ESP8266, en un VPS Linux con NGINX y systemd.
+
+    - Despliegue continuo por SSH con clave restringida, respaldo previo, verificación de salud y rollback automático.
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[#link("https://getonbrd-dashboard.visor-libros.workers.dev")[Dashboard de demanda laboral TI] (#link("https://github.com/jjenrique/getonbrd-dashboard")[código])]
+
+  ],
+  [
+    Nov 2026 – Dic 2026
+
+  ],
+  main-column-second-row: [
+    - Aplicación en Python, FastAPI y SQLite que analiza cerca de 900 ofertas activas de la API de Get on Board, con más de 170 pruebas automatizadas. Desarrollada con Claude Code.
+
+    - CI\/CD con GitHub Actions: pruebas en cada pull request, actualización diaria de datos y publicación en Cloudflare Workers, con la base de datos en Workers KV.
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[#link("https://chiprelibros.visor-libros.workers.dev")[Chipre Libros] y #link("https://visor-libros.visor-libros.workers.dev")[visor de libros 3D]]
+
+  ],
+  [
+    Dic 2026
+
+  ],
+  main-column-second-row: [
+    - Sitio web de mi emprendimiento de libros por encargo, con un visor 3D para configurar el libro hecho en Next.js, TypeScript y Three.js. Ambos publicados en Cloudflare Workers.
+
+  ],
+)
+
+== Habilidades
+
+#strong[Redes y conectividad (avanzado):] Routing, NAT y port forwarding, firewall, DNS público y local (BIND9), SSL\/TLS, VPN (OpenVPN), conectividad celular 3G\/4G y M2M
+
+#strong[Sistemas e infraestructura (avanzado):] Linux, NGINX, administración de servidores, VPS (DigitalOcean)
+
+#strong[Video y telemetría (avanzado):] CCTV, NVR\/MDVR, streaming de video, FFmpeg
+
+#strong[Electricidad y automatización (intermedio):] Electricidad industrial, tableros de control y fuerza, instrumentación, PLC
+
+#strong[Cloud e IoT (intermedio):] Amazon Web Services (AWS IoT), Cloudflare (Workers, KV), redes Wi-Fi, microcontroladores (ESP32\/ESP8266)
+
+#strong[Desarrollo y CI\/CD (intermedio):] Python (análisis de datos, automatización, APIs), SQL (MySQL), PHP, Django, Git, GitHub Actions, Claude Code
+
+#strong[Otras herramientas (básico):] Next.js, Three.js, FastAPI, C, OpenCV, Matlab\/Simulink
+
+== Idiomas
+
+- #strong[Inglés B2] (equivalencia universitaria). Reuniones técnicas con equipos de Estados Unidos, Europa y Asia, y viaje de trabajo a Dinamarca.
 
 == Certificaciones
 
@@ -251,27 +316,7 @@ Ingeniero Civil Electricista con experiencia en redes y comunicaciones, infraest
   main-column-second-row: [
     - Cursos: Electrónica, Telecomunicaciones, Control Automático, Análisis Digital de Señales, Microcontroladores.
 
+    - Ayudante coordinador del curso Análisis de Sistemas (2017-2018), delegado DIE UC y miembro de la rama IEEE.
+
   ],
 )
-
-== Experiencia Adicional
-
-- #strong[Ayudante de curso] Coordinador de curso Análisis de Sistemas, 2017-2018.
-
-- #strong[Delegado Estudiantil] Delegado DIE UC y miembro rama IEEE.
-
-== Habilidades
-
-#strong[Redes y conectividad (avanzado):] Routing, NAT y port forwarding, firewall, DNS público y local (BIND9), SSL\/TLS, VPN (OpenVPN), conectividad celular 3G\/4G y M2M
-
-#strong[Sistemas e infraestructura (avanzado):] Linux, NGINX, administración de servidores, VPS (DigitalOcean)
-
-#strong[Video y telemetría (avanzado):] CCTV, NVR\/MDVR, streaming de video, FFmpeg
-
-#strong[Desarrollo y datos (intermedio):] Python (análisis de datos, automatización, APIs), SQL (MySQL), PHP, Django, Git, GitHub Actions (CI\/CD), HTML\/CSS, LaTeX
-
-#strong[Cloud e IoT (intermedio):] Amazon Web Services (AWS IoT), redes Wi-Fi, microcontroladores (ESP32\/ESP8266)
-
-#strong[Electricidad y automatización (intermedio):] Electricidad industrial, tableros de control y fuerza, instrumentación, PLC
-
-#strong[Otras herramientas (básico):] C, OpenCV, Matlab\/Simulink
