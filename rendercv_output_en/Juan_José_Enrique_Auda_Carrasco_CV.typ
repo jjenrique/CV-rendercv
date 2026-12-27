@@ -6,7 +6,7 @@
   name: "Juan José Enrique Auda Carrasco",
   title: "Juan José Enrique Auda Carrasco - CV",
   footer: context { [#emph[Juan José Enrique Auda Carrasco -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Nov 2026] ],
+  top-note: [ #emph[Last updated in Dec 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "us-letter",
@@ -80,15 +80,15 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 11,
-    day: 28,
+    month: 12,
+    day: 26,
   ),
 )
 
 
 = Juan José Enrique Auda Carrasco
 
-  #headline([Electrical Engineer | Networking | Automation])
+  #headline([Electrical Engineer | Infrastructure & Networking | Automation])
 
 #connections(
   [#connection-with-icon("location-dot")[Santiago, Chile]],
@@ -102,7 +102,7 @@
 
 == Profile
 
-Electrical Engineer with experience in networking and communications, server infrastructure, video systems, data analysis, automation, artificial intelligence and software development. Passionate about technology and innovation, with strong programming and complex problem-solving skills.
+Electrical Engineer specialized in infrastructure and networking: Linux servers, VPN, DNS, video and telemetry in live operation, with 626 buses monitored and cameras from 20+ sites online. Electrical background with a SEC Class A license, control panels and PLC. In 2026 I added CI\/CD with GitHub Actions, Cloudflare Workers and AI-assisted development with Claude Code in my own published projects.
 
 == Experience
 
@@ -143,11 +143,7 @@ Electrical Engineer with experience in networking and communications, server inf
 
     - Managed a web application for controlling fruit warehouse operations.
 
-    - Developed a web application using MySQL and PHP.
-
-    - Provided online IT support to clients.
-
-    - Maintained software and hardware for laptops, desktop computers and printers.
+    - Developed a web application using MySQL and PHP, and provided technical support to clients.
 
   ],
   [
@@ -214,8 +210,6 @@ Electrical Engineer with experience in networking and communications, server inf
 
     - Developed an app using Python and Google's OR-Tools API for delivery route optimization.
 
-    - Designed a logistics process using SAP and barcode readers.
-
   ],
   [
     Jan 2017 – Mar 2017
@@ -226,6 +220,73 @@ Electrical Engineer with experience in networking and communications, server inf
 
   ],
 )
+
+== Projects
+
+#regular-entry(
+  [
+    #strong[Telemetry API for automated growing]
+
+    - PocketBase API that receives sensor readings from an ESP8266, running on a Linux VPS with NGINX and systemd.
+
+    - Continuous deployment over SSH with a restricted key, pre-deploy backup, health check and automatic rollback.
+
+  ],
+  [
+    Nov 2026 – Dec 2026
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[#link("https://getonbrd-dashboard.visor-libros.workers.dev")[IT job demand dashboard] (#link("https://github.com/jjenrique/getonbrd-dashboard")[code])]
+
+    - Python, FastAPI and SQLite application that analyzes about 900 active job posts from the Get on Board API, with 170+ automated tests. Developed with Claude Code.
+
+    - CI\/CD with GitHub Actions: tests on every pull request, daily data updates and publishing to Cloudflare Workers, with the database in Workers KV.
+
+  ],
+  [
+    Nov 2026 – Dec 2026
+
+  ],
+)
+
+#regular-entry(
+  [
+    #strong[#link("https://chiprelibros.visor-libros.workers.dev")[Chipre Libros] and #link("https://visor-libros.visor-libros.workers.dev")[3D book viewer]]
+
+    - Website for my custom-made book venture, with a 3D viewer to configure the book built with Next.js, TypeScript and Three.js. Both published on Cloudflare Workers.
+
+  ],
+  [
+    Dec 2026
+
+  ],
+)
+
+== Skills
+
+#strong[Networking & Connectivity (advanced):] Routing, NAT and port forwarding, firewall, public and local DNS (BIND9), SSL\/TLS, VPN (OpenVPN), 3G\/4G cellular and M2M connectivity
+
+#strong[Systems & Infrastructure (advanced):] Linux, NGINX, server administration, VPS (DigitalOcean)
+
+#strong[Video & Telemetry (advanced):] CCTV, NVR\/MDVR, video streaming, FFmpeg
+
+#strong[Electrical & Automation (intermediate):] Industrial electrical systems, control and power panels, instrumentation, PLC
+
+#strong[Cloud & IoT (intermediate):] Amazon Web Services (AWS IoT), Cloudflare (Workers, KV), Wi-Fi networks, microcontrollers (ESP32\/ESP8266)
+
+#strong[Development & CI\/CD (intermediate):] Python (data analysis, automation, APIs), SQL (MySQL), PHP, Django, Git, GitHub Actions, Claude Code
+
+#strong[Other Tools (basic):] Next.js, Three.js, FastAPI, C, OpenCV, Matlab\/Simulink
+
+== Languages
+
+- #strong[English B2] (university equivalency). Technical meetings with teams from the United States, Europe and Asia, and a work trip to Denmark.
+
+- #strong[Spanish] (native).
 
 == Certifications
 
@@ -260,19 +321,3 @@ Electrical Engineer with experience in networking and communications, server inf
 - #strong[Teaching Assistant] Course Coordinator for Systems Analysis, 2017-2018.
 
 - #strong[Student Representative] DIE UC Delegate and IEEE branch member.
-
-== Skills
-
-#strong[Networking & Connectivity (advanced):] Routing, NAT and port forwarding, firewall, public and local DNS (BIND9), SSL\/TLS, VPN (OpenVPN), 3G\/4G cellular and M2M connectivity
-
-#strong[Systems & Infrastructure (advanced):] Linux, NGINX, server administration, VPS (DigitalOcean)
-
-#strong[Video & Telemetry (advanced):] CCTV, NVR\/MDVR, video streaming, FFmpeg
-
-#strong[Development & Data (intermediate):] Python (data analysis, automation, APIs), SQL (MySQL), PHP, Django, Git, GitHub Actions (CI\/CD), HTML\/CSS, LaTeX
-
-#strong[Cloud & IoT (intermediate):] Amazon Web Services (AWS IoT), Wi-Fi networks, microcontrollers (ESP32\/ESP8266)
-
-#strong[Electrical & Automation (intermediate):] Industrial electrical systems, control and power panels, instrumentation, PLC
-
-#strong[Other Tools (basic):] C, OpenCV, Matlab\/Simulink

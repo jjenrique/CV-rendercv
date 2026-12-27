@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
 cv:
   name: Juan José Enrique Auda Carrasco
-  headline: Electrical Engineer | Networking | Automation
+  headline: Electrical Engineer | Infrastructure & Networking | Automation
   location: Santiago, Chile
   email: jjauda@uc.cl
   photo:
@@ -15,7 +15,7 @@ cv:
   custom_connections:
   sections:
     profile:
-      - Electrical Engineer with experience in networking and communications, server infrastructure, video systems, data analysis, automation, artificial intelligence and software development. Passionate about technology and innovation, with strong programming and complex problem-solving skills.
+      - 'Electrical Engineer specialized in infrastructure and networking: Linux servers, VPN, DNS, video and telemetry in live operation, with 626 buses monitored and cameras from 20+ sites online. Electrical background with a SEC Class A license, control panels and PLC. In 2026 I added CI/CD with GitHub Actions, Cloudflare Workers and AI-assisted development with Claude Code in my own published projects.'
     experience:
       - company: '[SRL](https://www.srl.cl/empresa/)'
         position: Development & Integration Engineer
@@ -41,9 +41,7 @@ cv:
         highlights:
           - Developed an integrated platform for monitoring Wi-Fi networks aboard RED buses.
           - Managed a web application for controlling fruit warehouse operations.
-          - Developed a web application using MySQL and PHP.
-          - Provided online IT support to clients.
-          - Maintained software and hardware for laptops, desktop computers and printers.
+          - Developed a web application using MySQL and PHP, and provided technical support to clients.
       - company: Einex S.A (Echeverría Izquierdo/Nexxo)
         position: Electrical Foreman
         date:
@@ -75,7 +73,45 @@ cv:
         summary:
         highlights:
           - Developed an app using Python and Google's OR-Tools API for delivery route optimization.
-          - Designed a logistics process using SAP and barcode readers.
+    projects:
+      - name: Telemetry API for automated growing
+        start_date: 2026-11
+        end_date: 2026-12
+        highlights:
+          - 'PocketBase API that receives sensor readings from an ESP8266, running on a Linux VPS with NGINX and systemd.'
+          - 'Continuous deployment over SSH with a restricted key, pre-deploy backup, health check and automatic rollback.'
+      - name: '[IT job demand dashboard](https://getonbrd-dashboard.visor-libros.workers.dev) ([code](https://github.com/jjenrique/getonbrd-dashboard))'
+        start_date: 2026-11
+        end_date: 2026-12
+        highlights:
+          - 'Python, FastAPI and SQLite application that analyzes about 900 active job posts from the Get on Board API, with 170+ automated tests. Developed with Claude Code.'
+          - 'CI/CD with GitHub Actions: tests on every pull request, daily data updates and publishing to Cloudflare Workers, with the database in Workers KV.'
+      - name: '[Chipre Libros](https://chiprelibros.visor-libros.workers.dev) and [3D book viewer](https://visor-libros.visor-libros.workers.dev)'
+        date: 2026-12
+        highlights:
+          - 'Website for my custom-made book venture, with a 3D viewer to configure the book built with Next.js, TypeScript and Three.js. Both published on Cloudflare Workers.'
+    # Skill level scale used in this section:
+    #   advanced     = in production; I troubleshoot non-trivial failures and design the solution
+    #   intermediate = I use it autonomously in real projects
+    #   basic        = used with guidance, in courses or in a lab
+    skills:
+      - label: Networking & Connectivity (advanced)
+        details: Routing, NAT and port forwarding, firewall, public and local DNS (BIND9), SSL/TLS, VPN (OpenVPN), 3G/4G cellular and M2M connectivity
+      - label: Systems & Infrastructure (advanced)
+        details: Linux, NGINX, server administration, VPS (DigitalOcean)
+      - label: Video & Telemetry (advanced)
+        details: CCTV, NVR/MDVR, video streaming, FFmpeg
+      - label: Electrical & Automation (intermediate)
+        details: Industrial electrical systems, control and power panels, instrumentation, PLC
+      - label: Cloud & IoT (intermediate)
+        details: Amazon Web Services (AWS IoT), Cloudflare (Workers, KV), Wi-Fi networks, microcontrollers (ESP32/ESP8266)
+      - label: Development & CI/CD (intermediate)
+        details: Python (data analysis, automation, APIs), SQL (MySQL), PHP, Django, Git, GitHub Actions, Claude Code
+      - label: Other Tools (basic)
+        details: Next.js, Three.js, FastAPI, C, OpenCV, Matlab/Simulink
+    languages:
+      - bullet: '**English B2** (university equivalency). Technical meetings with teams from the United States, Europe and Asia, and a work trip to Denmark.'
+      - bullet: '**Spanish** (native).'
     certifications:
       - bullet: '**[SEC Class A License](https://wlhttp.sec.cl/rnii/public/licencia/qr?o=f5fadb9edfac5b9324c6db95b80eebbe)** Electrical Installer'
       - bullet: '**[Data Analysis with Python](https://www.freecodecamp.org/certification/fcc97b8767b-5a07-4487-b743-fd7d5742d505/data-analysis-with-python-v7)** freeCodeCamp.org, December 2022'
@@ -94,25 +130,6 @@ cv:
     additional_experience:
       - bullet: '**Teaching Assistant** Course Coordinator for Systems Analysis, 2017-2018.'
       - bullet: '**Student Representative** DIE UC Delegate and IEEE branch member.'
-    # Skill level scale used in this section:
-    #   advanced     = in production; I troubleshoot non-trivial failures and design the solution
-    #   intermediate = I use it autonomously in real projects
-    #   basic        = used with guidance, in courses or in a lab
-    skills:
-      - label: Networking & Connectivity (advanced)
-        details: Routing, NAT and port forwarding, firewall, public and local DNS (BIND9), SSL/TLS, VPN (OpenVPN), 3G/4G cellular and M2M connectivity
-      - label: Systems & Infrastructure (advanced)
-        details: Linux, NGINX, server administration, VPS (DigitalOcean)
-      - label: Video & Telemetry (advanced)
-        details: CCTV, NVR/MDVR, video streaming, FFmpeg
-      - label: Development & Data (intermediate)
-        details: Python (data analysis, automation, APIs), SQL (MySQL), PHP, Django, Git, GitHub Actions (CI/CD), HTML/CSS, LaTeX
-      - label: Cloud & IoT (intermediate)
-        details: Amazon Web Services (AWS IoT), Wi-Fi networks, microcontrollers (ESP32/ESP8266)
-      - label: Electrical & Automation (intermediate)
-        details: Industrial electrical systems, control and power panels, instrumentation, PLC
-      - label: Other Tools (basic)
-        details: C, OpenCV, Matlab/Simulink
 design:
   theme: classic
   sections:
